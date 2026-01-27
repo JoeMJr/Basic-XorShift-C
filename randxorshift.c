@@ -58,7 +58,6 @@ int randumbrange(int min, int max){
         time_t currentTime = time(NULL);
         //printf("Seconds since January 1, 1970 = %ld\n", currentTime);
         start.a = (unsigned int) currentTime;
-        //printf("I was not set!\n");
     }
     struct xorshift32_state *rando = &start;
     rando = &start;
